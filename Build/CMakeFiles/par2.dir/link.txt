@@ -1,0 +1,1 @@
+/apps/generic/gcc/13.3.0/bin/g++ @CMakeFiles/par2.dir/objects1.rsp -o par2 @CMakeFiles/par2.dir/linkLibs.rsp -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs" -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib"

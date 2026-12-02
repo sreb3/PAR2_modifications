@@ -1,0 +1,1083 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:204 (message)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      The system is: Linux - 4.18.0-553.126.1.el8_10.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /apps/generic/gcc/13.3.0/bin/g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1102 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:75 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Checking whether the CUDA compiler is NVIDIA using "" matched "nvcc: NVIDIA \\(R\\) Cuda compiler driver":
+      nvcc: NVIDIA (R) Cuda compiler driver
+      Copyright (c) 2005-2024 NVIDIA Corporation
+      Built on Tue_Oct_29_23:50:19_PDT_2024
+      Cuda compilation tools, release 12.6, V12.6.85
+      Build cuda_12.6.r12.6/compiler.35059454_0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:53 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:307 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Compiling the CUDA compiler identification source file "CMakeCUDACompilerId.cu" succeeded.
+      Compiler: /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/nvcc 
+      Build flags: 
+      Id flags: --keep;--keep-dir;tmp -v
+      
+      The output was:
+      0
+      #$ _NVVM_BRANCH_=nvvm
+      #$ _SPACE_= 
+      #$ _CUDART_=cudart
+      #$ _HERE_=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin
+      #$ _THERE_=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin
+      #$ _TARGET_SIZE_=
+      #$ _TARGET_DIR_=
+      #$ _TARGET_DIR_=targets/x86_64-linux
+      #$ TOP=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/..
+      #$ CICC_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../nvvm/bin
+      #$ NVVMIR_LIBRARY_DIR=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../nvvm/libdevice
+      #$ LD_LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../lib:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib:/apps/generic/gcc/13.3.0/lib64
+      #$ PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../nvvm/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin:/home1/rebarber/.codex/packages/app-server-daemon/releases/0.167.0-x86_64-unknown-linux-musl/codex-path:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0wmcNyF:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0AKgyqb:/home1/rebarber/.codex/packages/standalone/releases/0.166.0-x86_64-unknown-linux-musl/codex-path:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/bin:/apps/generic/gcc/13.3.0/bin:/apps/utilities:/apps/conda/miniforge3/25.3.0/condabin:/home1/rebarber/.local/bin:/home1/rebarber/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+      #$ INCLUDES="-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"  
+      #$ LIBRARIES=  "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"
+      #$ CUDAFE_FLAGS=
+      #$ PTXAS_FLAGS=
+      #$ rm tmp/a_dlink.reg.c
+      #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ cudafe++ --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" 
+      #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" 
+      #$ "$CICC_PATH/cicc" --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"
+      #$ ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" 
+      #$ fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" 
+      #$ gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" 
+      #$ nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"
+      #$ fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" 
+      #$ gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/crt/link.stub" -o "tmp/a_dlink.o" 
+      #$ g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" 
+      
+      
+      Compilation of the CUDA compiler identification source "CMakeCUDACompilerId.cu" produced "a.out"
+      
+      The CUDA compiler identification is NVIDIA, found in:
+        /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:523 (message)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CUDA nvcc implicit link information:
+        found 'PATH=' string: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../nvvm/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin:/home1/rebarber/.codex/packages/app-server-daemon/releases/0.167.0-x86_64-unknown-linux-musl/codex-path:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0wmcNyF:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0AKgyqb:/home1/rebarber/.codex/packages/standalone/releases/0.166.0-x86_64-unknown-linux-musl/codex-path:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/bin:/apps/generic/gcc/13.3.0/bin:/apps/utilities:/apps/conda/miniforge3/25.3.0/condabin:/home1/rebarber/.local/bin:/home1/rebarber/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin]
+        found 'LIBRARIES=' string: ["-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"]
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: ["$CICC_PATH/cicc" --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher name: [g++]
+        found link launcher absolute path: [/apps/generic/gcc/13.3.0/bin/g++]
+      
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=520] ==> ignore
+          arg [-D__NV_LEGACY_LAUNCH] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore
+          arg [a.out] ==> ignore
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCUDACompiler.cmake:579 (message)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CUDA nvcc include information:
+        found 'PATH=' string: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../nvvm/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin:/home1/rebarber/.codex/packages/app-server-daemon/releases/0.167.0-x86_64-unknown-linux-musl/codex-path:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0wmcNyF:/home1/rebarber/.codex/tmp/arg0-linux/codex-arg0AKgyqb:/home1/rebarber/.codex/packages/standalone/releases/0.166.0-x86_64-unknown-linux-musl/codex-path:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/bin:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/bin:/apps/generic/gcc/13.3.0/bin:/apps/utilities:/apps/conda/miniforge3/25.3.0/condabin:/home1/rebarber/.local/bin:/home1/rebarber/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin]
+        found 'LIBRARIES=' string: ["-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"]
+        considering line: [#$ rm tmp/a_dlink.reg.c]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++ -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [cudafe++ --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed  --m64 --parse_templates --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.cpp" --stub_file_name "CMakeCUDACompilerId.cudafe1.stub.c" --gen_module_id_file --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" "tmp/CMakeCUDACompilerId.cpp4.ii" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -E -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -D__CUDACC__ -D__NVCC__  "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -include "cuda_runtime.h" -m64 "CMakeCUDACompilerId.cu" -o "tmp/CMakeCUDACompilerId.cpp1.ii" ]
+        considering line: ["$CICC_PATH/cicc" --c++17 --gnu_version=130300 --display_error_number --orig_src_file_name "CMakeCUDACompilerId.cu" --orig_src_path_name "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/3.26.5/CompilerIdCUDA/CMakeCUDACompilerId.cu" --allow_managed   -arch compute_52 -m64 --no-version-ident -ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 --include_file_name "CMakeCUDACompilerId.fatbin.c" -tused --module_id_file_name "tmp/CMakeCUDACompilerId.module_id" --gen_c_file_name "tmp/CMakeCUDACompilerId.cudafe1.c" --stub_file_name "tmp/CMakeCUDACompilerId.cudafe1.stub.c" --gen_device_file_name "tmp/CMakeCUDACompilerId.cudafe1.gpu"  "tmp/CMakeCUDACompilerId.cpp1.ii" -o "tmp/CMakeCUDACompilerId.ptx"]
+        considering line: [ptxas -arch=sm_52 -m64  "tmp/CMakeCUDACompilerId.ptx"  -o "tmp/CMakeCUDACompilerId.sm_52.cubin" ]
+        considering line: [fatbinary --create="tmp/CMakeCUDACompilerId.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " "--image3=kind=elf,sm=52,file=tmp/CMakeCUDACompilerId.sm_52.cubin" "--image3=kind=ptx,sm=52,file=tmp/CMakeCUDACompilerId.ptx" --embedded-fatbin="tmp/CMakeCUDACompilerId.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH__=520 -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++  -DCUDA_DOUBLE_MATH_FUNCTIONS -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"   -m64 "tmp/CMakeCUDACompilerId.cudafe1.cpp" -o "tmp/CMakeCUDACompilerId.o" ]
+        considering line: [nvlink -m64 --arch=sm_52 --register-link-binaries="tmp/a_dlink.reg.c"    "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib" -cpu-arch=X86_64 "tmp/CMakeCUDACompilerId.o"  -lcudadevrt  -o "tmp/a_dlink.sm_52.cubin" --host-ccbin "gcc"]
+          ignoring nvlink line
+        considering line: [fatbinary --create="tmp/a_dlink.fatbin" -64 --cicc-cmdline="-ftz=0 -prec_div=1 -prec_sqrt=1 -fmad=1 " -link "--image3=kind=elf,sm=52,file=tmp/a_dlink.sm_52.cubin" --embedded-fatbin="tmp/a_dlink.fatbin.c" ]
+        considering line: [gcc -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -c -x c++ -DFATBINFILE="\\"tmp/a_dlink.fatbin.c\\"" -DREGISTERLINKBINARYFILE="\\"tmp/a_dlink.reg.c\\"" -I. -D__NV_EXTRA_INITIALIZATION= -D__NV_EXTRA_FINALIZATION= -D__CUDA_INCLUDE_COMPILER_INTERNAL_HEADERS__  -Wno-psabi "-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"    -D__CUDACC_VER_MAJOR__=12 -D__CUDACC_VER_MINOR__=6 -D__CUDACC_VER_BUILD__=85 -D__CUDA_API_VER_MAJOR__=12 -D__CUDA_API_VER_MINOR__=6 -D__NVCC_DIAG_PRAGMA_SUPPORT__=1 -m64 "/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/crt/link.stub" -o "tmp/a_dlink.o" ]
+        considering line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          extracted link line: [g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+        considering line: []
+        extracted link launcher name: [g++]
+        found link launcher absolute path: [/apps/generic/gcc/13.3.0/bin/g++]
+        found 'INCLUDES=' string: ["-I/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include"  ]
+      
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        link line: [cuda-fake-ld g++ -D__CUDA_ARCH_LIST__=520 -D__NV_LEGACY_LAUNCH -m64 -Wl,--start-group "tmp/a_dlink.o" "tmp/CMakeCUDACompilerId.o"   "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs" "-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib"  -lcudadevrt  -lcudart_static  -lrt -lpthread  -ldl  -Wl,--end-group -o "a.out" ]
+          arg [cuda-fake-ld] ==> ignore
+          arg [g++] ==> ignore
+          arg [-D__CUDA_ARCH_LIST__=520] ==> ignore
+          arg [-D__NV_LEGACY_LAUNCH] ==> ignore
+          arg [-m64] ==> ignore
+          arg [-Wl,--start-group] ==> ignore
+          arg [tmp/a_dlink.o] ==> ignore
+          arg [tmp/CMakeCUDACompilerId.o] ==> ignore
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib]
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-Wl,--end-group] ==> ignore
+          arg [-o] ==> ignore
+          arg [a.out] ==> ignore
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib/stubs] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl]
+        implicit objs: []
+        implicit dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL"
+      binary: "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL"
+    cmakeVariables:
+      CMAKE_CUDA_ARCHITECTURES: "60-real;70-real;80-real;86-real;89"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL
+        
+        Run Build Command(s):/usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_11018/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_11018.dir/build.make CMakeFiles/cmTC_11018.dir/build
+        gmake[1]: Entering directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL'
+        Building CXX object CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o
+        /apps/generic/gcc/13.3.0/bin/g++   -v -o CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_11018.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/SLURM_13887807/cc3OMmwa.s
+        GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 8.5.0 20210514 (Red Hat 8.5.0-20), GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 61f07cec52260e8c39d3a2a1b5d7a297
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/'
+         as -v --64 -o CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o /tmp/SLURM_13887807/cc3OMmwa.s
+        GNU assembler version 2.30 (x86_64-redhat-linux) using BFD version version 2.30-128.el8_10
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_11018
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11018.dir/link.txt --verbose=1
+        /apps/generic/gcc/13.3.0/bin/g++  -v CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_11018 
+        Using built-in specs.
+        COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++
+        COLLECT_LTO_WRAPPER=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_11018' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_11018.'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/SLURM_13887807/ccZXrCLr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_11018 /lib/../lib64/crt1.o /lib/../lib64/crti.o /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_11018' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_11018.'
+        gmake[1]: Leaving directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+          add: [/usr/local/include]
+          add: [/apps/generic/gcc/13.3.0/include]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0/backward]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/include] ==> [/apps/generic/gcc/13.3.0/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include;/apps/generic/gcc/13.3.0/include/c++/13.3.0;/apps/generic/gcc/13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu;/apps/generic/gcc/13.3.0/include/c++/13.3.0/backward;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include;/usr/local/include;/apps/generic/gcc/13.3.0/include;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL]
+        ignore line: []
+        ignore line: [Run Build Command(s):/usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_11018/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_11018.dir/build.make CMakeFiles/cmTC_11018.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-mQfxSL']
+        ignore line: [Building CXX object CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/apps/generic/gcc/13.3.0/bin/g++   -v -o CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_11018.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/SLURM_13887807/cc3OMmwa.s]
+        ignore line: [GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 8.5.0 20210514 (Red Hat 8.5.0-20)  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 61f07cec52260e8c39d3a2a1b5d7a297]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o /tmp/SLURM_13887807/cc3OMmwa.s]
+        ignore line: [GNU assembler version 2.30 (x86_64-redhat-linux) using BFD version version 2.30-128.el8_10]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_11018]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11018.dir/link.txt --verbose=1]
+        ignore line: [/apps/generic/gcc/13.3.0/bin/g++  -v CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_11018 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_11018' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_11018.']
+        link line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/SLURM_13887807/ccZXrCLr.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_11018 /lib/../lib64/crt1.o /lib/../lib64/crti.o /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/SLURM_13887807/ccZXrCLr.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_11018] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> obj [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_11018.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> obj [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/apps/generic/gcc/13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/apps/generic/gcc/13.3.0/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/apps/generic/gcc/13.3.0/lib64;/lib64;/usr/lib64;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib;/apps/generic/gcc/13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:19 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    checks:
+      - "Detecting CUDA compiler ABI info"
+    directories:
+      source: "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo"
+      binary: "/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo"
+    cmakeVariables:
+      CMAKE_CUDA_ARCHITECTURES: "60-real;70-real;80-real;86-real;89"
+      CMAKE_CUDA_FLAGS: ""
+      CMAKE_CUDA_FLAGS_DEBUG: "-g"
+      CMAKE_CUDA_RUNTIME_LIBRARY: "Static"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CUDA_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo
+        
+        Run Build Command(s):/usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_37381/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_37381.dir/build.make CMakeFiles/cmTC_37381.dir/build
+        gmake[1]: Entering directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo'
+        Building CUDA object CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o
+        /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/nvcc -forward-unknown-to-host-compiler   --generate-code=arch=compute_60,code=[sm_60] --generate-code=arch=compute_70,code=[sm_70] --generate-code=arch=compute_80,code=[sm_80] --generate-code=arch=compute_86,code=[sm_86] --generate-code=arch=compute_89,code=[compute_89,sm_89]   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=600' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=600 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=600' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=700' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=700 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=700' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=800' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=800 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=800' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=860' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=860 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=860' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=890 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.cu -dumpbase-ext .cu
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.'
+        Using built-in specs.
+        COLLECT_GCC=gcc
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=890 -D __CUDA_ARCH_LIST__=600,700,800,860,890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS /tmp/SLURM_13887807/tmpxft_00000038_00000000-6_CMakeCUDACompilerABI.compute_89.cudafe1.cpp -quiet -dumpdir CMakeFiles/cmTC_37381.dir/ -dumpbase CMakeCUDACompilerABI.cu.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -Wno-psabi -version -o /tmp/SLURM_13887807/ccCP6NkZ.s
+        GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 8.5.0 20210514 (Red Hat 8.5.0-20), GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include
+         /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include
+         /usr/local/include
+         /apps/generic/gcc/13.3.0/include
+         /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 61f07cec52260e8c39d3a2a1b5d7a297
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/'
+         as -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include --64 -o CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o /tmp/SLURM_13887807/ccCP6NkZ.s
+        GNU assembler version 2.30 (x86_64-redhat-linux) using BFD version version 2.30-128.el8_10
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600,700,800,860,890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.'
+        Linking CUDA executable cmTC_37381
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_37381.dir/link.txt --verbose=1
+        /apps/generic/gcc/13.3.0/bin/g++  -v CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -o cmTC_37381  -lcudadevrt -lcudart_static -lrt -lpthread -ldl  -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs" -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib"
+        Using built-in specs.
+        COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++
+        COLLECT_LTO_WRAPPER=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c,c++,fortran,lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 13.3.0 (GCC) 
+        COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_37381' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_37381.'
+         /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/SLURM_13887807/ccvz0TPU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_37381 /lib/../lib64/crt1.o /lib/../lib64/crti.o /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_37381' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_37381.'
+        gmake[1]: Leaving directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:19 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CUDA implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+          add: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+          add: [/usr/local/include]
+          add: [/apps/generic/gcc/13.3.0/include]
+          add: [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/include]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        collapse include dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward] ==> [/apps/generic/gcc/13.3.0/include/c++/13.3.0/backward]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/include] ==> [/apps/generic/gcc/13.3.0/include]
+        collapse include dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/include;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include;/apps/generic/gcc/13.3.0/include/c++/13.3.0;/apps/generic/gcc/13.3.0/include/c++/13.3.0/x86_64-pc-linux-gnu;/apps/generic/gcc/13.3.0/include/c++/13.3.0/backward;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include;/usr/local/include;/apps/generic/gcc/13.3.0/include;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:152 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:19 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Parsed CUDA implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: /home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo]
+        ignore line: []
+        ignore line: [Run Build Command(s):/usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_37381/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_37381.dir/build.make CMakeFiles/cmTC_37381.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home1/rebarber/csci596/project/par2_project/Build-restart/CMakeFiles/CMakeScratch/TryCompile-pGK3xo']
+        ignore line: [Building CUDA object CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/nvcc -forward-unknown-to-host-compiler   --generate-code=arch=compute_60 code=[sm_60] --generate-code=arch=compute_70 code=[sm_70] --generate-code=arch=compute_80 code=[sm_80] --generate-code=arch=compute_86 code=[sm_86] --generate-code=arch=compute_89 code=[compute_89 sm_89]   -Xcompiler=-v -MD -MT CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -MF CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o.d -x cu -c /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=600' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=600 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=600' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-11_CMakeCUDACompilerABI.compute_60.cpp1.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=700' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=700 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=700' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-12_CMakeCUDACompilerABI.compute_70.cpp1.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=800' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=800 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=800' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-13_CMakeCUDACompilerABI.compute_80.cpp1.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=860' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=860 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=860' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-14_CMakeCUDACompilerABI.compute_86.cpp1.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=890 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-15_CMakeCUDACompilerABI.compute_89.cpp1.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -E -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D __CUDACC__ -D __NVCC__ -D __CUDACC_VER_MAJOR__=12 -D __CUDACC_VER_MINOR__=6 -D __CUDACC_VER_BUILD__=85 -D __CUDA_API_VER_MAJOR__=12 -D __CUDA_API_VER_MINOR__=6 -D __NVCC_DIAG_PRAGMA_SUPPORT__=1 -include cuda_runtime.h /usr/share/cmake/Modules/CMakeCUDACompilerABI.cu -o /tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii -m64 -mtune=generic -march=x86-64 -dumpdir /tmp/SLURM_13887807/ -dumpbase tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.cu -dumpbase-ext .cu]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-E' '-D' '__CUDACC__' '-D' '__NVCC__' '-v' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-D' '__CUDACC_VER_MAJOR__=12' '-D' '__CUDACC_VER_MINOR__=6' '-D' '__CUDACC_VER_BUILD__=85' '-D' '__CUDA_API_VER_MAJOR__=12' '-D' '__CUDA_API_VER_MINOR__=6' '-D' '__NVCC_DIAG_PRAGMA_SUPPORT__=1' '-include' 'cuda_runtime.h' '-m64' '-o' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.ii' '-mtune=generic' '-march=x86-64' '-dumpdir' '/tmp/SLURM_13887807/tmpxft_00000038_00000000-5_CMakeCUDACompilerABI.cpp4.']
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=gcc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/']
+        ignore line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/cc1plus -quiet -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include -D_GNU_SOURCE -D __CUDA_ARCH__=890 -D __CUDA_ARCH_LIST__=600 700 800 860 890 -D __NV_LEGACY_LAUNCH -D CUDA_DOUBLE_MATH_FUNCTIONS /tmp/SLURM_13887807/tmpxft_00000038_00000000-6_CMakeCUDACompilerABI.compute_89.cudafe1.cpp -quiet -dumpdir CMakeFiles/cmTC_37381.dir/ -dumpbase CMakeCUDACompilerABI.cu.cpp -dumpbase-ext .cpp -m64 -mtune=generic -march=x86-64 -Wno-psabi -version -o /tmp/SLURM_13887807/ccCP6NkZ.s]
+        ignore line: [GNU C++17 (GCC) version 13.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 8.5.0 20210514 (Red Hat 8.5.0-20)  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include/openblas]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/include]
+        ignore line: [ /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../include/c++/13.3.0/backward]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/include]
+        ignore line: [ /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 61f07cec52260e8c39d3a2a1b5d7a297]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/']
+        ignore line: [ as -v -I /apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include --64 -o CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o /tmp/SLURM_13887807/ccCP6NkZ.s]
+        ignore line: [GNU assembler version 2.30 (x86_64-redhat-linux) using BFD version version 2.30-128.el8_10]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-D' '__CUDA_ARCH__=890' '-D' '__CUDA_ARCH_LIST__=600 700 800 860 890' '-D' '__NV_LEGACY_LAUNCH' '-c' '-D' 'CUDA_DOUBLE_MATH_FUNCTIONS' '-v' '-Wno-psabi' '-I' '/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/bin/../targets/x86_64-linux/include' '-m64' '-o' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.']
+        ignore line: [Linking CUDA executable cmTC_37381]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_37381.dir/link.txt --verbose=1]
+        ignore line: [/apps/generic/gcc/13.3.0/bin/g++  -v CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -o cmTC_37381  -lcudadevrt -lcudart_static -lrt -lpthread -ldl  -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs" -L"/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib"]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/apps/generic/gcc/13.3.0/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../gcc/configure --target=x86_64-pc-linux-gnu --enable-offload-targets=nvptx-none --without-cuda-driver --disable-bootstrap --disable-multilib --enable-languages=c c++ fortran lto --enable-threads=posix --with-fpmath=avx --prefix=/apps/generic/gcc/13.3.0]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 13.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/:/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib/:/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_37381' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs' '-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_37381.']
+        link line: [ /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2 -plugin /apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so -plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/SLURM_13887807/ccvz0TPU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_37381 /lib/../lib64/crt1.o /lib/../lib64/crti.o /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0 -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64 -L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib -L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../.. CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o -lcudadevrt -lcudart_static -lrt -lpthread -ldl -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/apps/generic/gcc/13.3.0/libexec/gcc/x86_64-pc-linux-gnu/13.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/SLURM_13887807/ccvz0TPU.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_37381] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o] ==> obj [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+          arg [-L/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib] ==> dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib]
+          arg [-L/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..]
+          arg [CMakeFiles/cmTC_37381.dir/CMakeCUDACompilerABI.cu.o] ==> ignore
+          arg [-lcudadevrt] ==> lib [cudadevrt]
+          arg [-lcudart_static] ==> lib [cudart_static]
+          arg [-lrt] ==> lib [rt]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ldl] ==> lib [dl]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o] ==> obj [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64/../lib64] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0] ==> [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../../../lib64] ==> [/apps/generic/gcc/13.3.0/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64]
+        collapse library dir [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib] ==> [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib]
+        collapse library dir [/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/../../..] ==> [/apps/generic/gcc/13.3.0/lib]
+        implicit libs: [cudadevrt;cudart_static;rt;pthread;dl;stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtbegin.o;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib/stubs;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/cuda-12.6.3-4yhbknw/targets/x86_64-linux/lib;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openblas-0.3.28-mgrljin/lib64;/apps/generic/gcc/13.3.0/lib/gcc/x86_64-pc-linux-gnu/13.3.0;/apps/generic/gcc/13.3.0/lib64;/lib64;/usr/lib64;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/openmpi-5.0.5-mufqd73/lib;/apps/spack/2406/apps/linux-rocky8-x86_64_v3/gcc-13.3.0/python-3.11.9-x74mtjf/lib;/apps/generic/gcc/13.3.0/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeTestCUDACompiler.cmake:63 (message)"
+      - "CMakeLists.txt:14 (project)"
+    message: |
+      Detecting the CUDA native architecture(s) failed with the following output:
+        No CUDA devices found.
+      
+...
