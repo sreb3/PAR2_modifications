@@ -9,3 +9,5 @@ This repository includes the source code for a modified version of PAR², a Lagr
 | **Continuous Source** | Explanation |
 | **Sorption Behaviors** | Explanation |
 | **MODFLOW-6 Compatibility** | Explanation |
+
+![RWPT Animation](animations/resume.gif)
