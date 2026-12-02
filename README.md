@@ -28,6 +28,6 @@ This repository includes the source code for a modified version of PAR², a Lagr
 # Sorption Behaviors
 ![Sorption](animations/sorption.gif)
 
-# Multiple modifications
+# Combined modifications
 ![Combined](animations/combined.gif)
 
