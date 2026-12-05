@@ -32,7 +32,11 @@ I added an option to specify retardation factors for groups of particles. The ad
 
 $$ R\frac{\partial c}{\partial t}(x,t) = -v\frac{\partial c}{\partial x}(x,t) + D\frac{\partial^2 c}{\partial x^2}(x,t)$$
 
-Following [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/), $\Delta t$ is replaced by a $\frac{\Delta t}{R}$ to update particle positions at each time step. However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the PFAS application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
+([Hansen 2018](https://pubmed.ncbi.nlm.nih.gov/28722824/)). PAR² uses the equation
+
+$$\mathbf{X}_i(t+\Delta t) = \mathbf{X}_i(t) + \mathbf{A}\left(\mathbf{X}_i(t)\right)\Delta t + \mathbf{B}\left(\mathbf{X}_i(t)\right) \cdot \boldsymbol{\xi}(t)\sqrt{\Delta t}$$
+
+to update particle positions at each time step. Following [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/), to reflect retardation $\Delta t$ is replaced by a $\frac{\Delta t}{R}$ in every update. However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the PFAS application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
 
 ![Sorption](animations/sorption.gif)
 
