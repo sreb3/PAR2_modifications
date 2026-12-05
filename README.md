@@ -1,5 +1,5 @@
 # PAR² modifications
-This repository includes the source code for a modified version of PAR², a Lagrangian Random Walk Particle Tracking (RWPT) solute transport simulator found [here](https://github.com/GerryR/par2).
+The original PAR² Lagrangian Random Walk Particle Tracking (RWPT) solute transport simulator is found [here](https://github.com/GerryR/par2). This repository includes source code for a modified version of PAR² with additional capabilities.
 
 | Modification | Reason |
 | :--- | :--- |
