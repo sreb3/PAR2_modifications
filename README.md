@@ -55,7 +55,8 @@ MODFLOW-6 includes many functionalities
 
 This repository contains a Python script which converts the output of an MODFLOW-6 simulations into the format of a MODFLOW-2005 simulation, allowing MODFLOW-6 and PAR² to be used together in a simulation pipeline. 
 
-_Usage_: []
+_Usage_:
+python par2_project/Utilities/mf6_to_par2.py --budget /path/to/mf6output/mf6_model.cbb --grid /path/to/mf6output/mf6_model.dis.grb --output /path/to/par2_input/par2_input.ftl
 
 # In Progress: Sorption Behaviors
 
