@@ -28,14 +28,11 @@ Reason for implementation: Some research questions require simulating only until
 
 # In Progress: Sorption Behaviors
 
-$$
-\Delta
-$$
+I added an option to specify retardation factors for groups of particles. The advection-dispersion equation with added sorption/retardation becomes
 
-I added an option to specify retardation factors for groups of particles.
+$$ R\frac{\partial c}{\partial t}(x,t) = -v\frac{\partial c}{\partial x}(x,t) + D\frac{\partial^2 c}{\partial x^2}(x,t)$$
 
-To modify particle position updates at every time step, essentially each $\Delta t$ is replaced by a $\frac{\Delta t}{R}$.
-However, I am not sure that the way I implemented it is entirely scientifically sound, particularly for the PFAA application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
+Following [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/), $\Delta t$ is replaced by a $\frac{\Delta t}{R}$ to update particle positions at each time step. However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the PFAS application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
 
 ![Sorption](animations/sorption.gif)
 
