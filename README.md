@@ -1,12 +1,15 @@
 # PAR² modifications
-The original PAR² Lagrangian Random Walk Particle Tracking (RWPT) solute transport simulator is found [here](https://github.com/GerryR/par2). This repository includes source code for a modified version of PAR² with additional capabilities, created as a CSCI 596: Scientific Computing & Visualization project.
+This repository includes source code for a modified version of PAR² with additional capabilities, created as a CSCI 596: Scientific Computing & Visualization project. The original PAR² Lagrangian Random Walk Particle Tracking (RWPT) solute transport simulator is found [here](https://github.com/GerryR/par2). 
 
 # Original
+
+The original PAR² simulates the transport of particles beginning at a single box source. 
+
 ![Original](animations/original.gif)
 
 # Resume
 
-Resumes a previous simulation by loading particle positions from a saved snapshot file and continuing particle tracking with the same velocity field.
+This capability resumes a previous simulation by loading particle positions from a saved snapshot file and continuing particle tracking with the same velocity field.
 
 Reason for implementation: Some research questions require simulating only until the first particle arrives at a control plane, while others require simulation until the last particle arrives. This function allows you to simulate the time between first and last arrival without re-running the steps before the first arrival. This is one example, but the 'resume' feature can prevent duplicate computation in a variety of scenarios, especially in the context of numerous Monte Carlo simulations.
 
@@ -21,11 +24,22 @@ Reason for implementation: Some research questions require simulating only until
 # Continuous Source
 ![Continuous](animations/continuous.gif)
 
-# Sorption Behaviors
-![Sorption](animations/sorption.gif)
-
-# Combined Mdifications
-![Combined](animations/combined.gif)
-
 # MODFLOW-6 Compatibility
 
+# In Progress: Sorption Behaviors
+
+$$
+\Delta
+$$
+
+I added an option to specify retardation factors for groups of particles.
+
+To modify particle position updates at every time step, essentially each $\Delta t$ is replaced by a $\frac{\Delta t}{R}$.
+However, I am not sure that the way I implemented it is entirely scientifically sound, particularly for the PFAA application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
+
+![Sorption](animations/sorption.gif)
+
+# Next Step
+
+- It would be useful to evaluate the impact of each modification on the runtime of PAR².
+- The implementation of retardation factors is preliminary, and will be modified in the future to more accurately reflect the behavior of various PFAA (a subclass of PFAS) compounds.
