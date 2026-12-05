@@ -36,11 +36,11 @@ $$ R\frac{\partial c}{\partial t}(x,t) = -v\frac{\partial c}{\partial x}(x,t) + 
 
 $$\mathbf{X}_i(t+\Delta t) = \mathbf{X}_i(t) + \mathbf{A}\left(\mathbf{X}_i(t)\right)\Delta t + \mathbf{B}\left(\mathbf{X}_i(t)\right) \cdot \boldsymbol{\xi}(t)\sqrt{\Delta t}$$
 
-In the modified PAR², retardation is implemented essentially by replacing each $\Delta t$ with $\frac{\Delta t}{R}$ in every update, following the approach of [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/). However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the PFAS application that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
+In the modified PAR², retardation is implemented essentially by replacing each $\Delta t$ with $\frac{\Delta t}{R}$ in every update, following the approach of [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/). However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the application to per- and polyfluoroalkyl substances (PFAS) that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
 
 ![Sorption](animations/sorption.gif)
 
-# Next Step
+# Next Steps
 
 - It would be useful to evaluate the impact of each modification on the runtime of PAR².
 - The implementation of retardation factors is preliminary, and will be modified in the future to more accurately reflect the behavior of various PFAA (a subclass of PFAS) compounds.
