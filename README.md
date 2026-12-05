@@ -36,11 +36,13 @@ $$ R\frac{\partial c}{\partial t}(x,t) = -v\frac{\partial c}{\partial x}(x,t) + 
 
 $$\mathbf{X}_i(t+\Delta t) = \mathbf{X}_i(t) + \mathbf{A}\left(\mathbf{X}_i(t)\right)\Delta t + \mathbf{B}\left(\mathbf{X}_i(t)\right) \cdot \boldsymbol{\xi}(t)\sqrt{\Delta t}$$
 
-In the modified PAR², retardation is implemented essentially by replacing each $\Delta t$ with $\frac{\Delta t}{R}$ in every update, following the approach of [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/). However, I am not confident that the way I implemented it is entirely scientifically sound, particularly for the application to per- and polyfluoroalkyl substances (PFAS) that I am planning to pursue. Therefore, future updates may be necessary. Below is a visualization of my preliminary implementation.
+In the modified PAR², retardation is implemented by replacing $\Delta t$ with $\frac{\Delta t}{R}$ in each update, following the approach of [Perez-Illanes & Fernandez-Garcia](https://pubmed.ncbi.nlm.nih.gov/38279644/). However, I am not confident that the way I implemented it is entirely scientifically sound, especially for the application I am pursuing, so future updates may be necessary. Below is a visualization of my preliminary implementation.
+
+Reason for implementation:  One of my research projects investigates the groundwater transport of per- and polyfluoroalkyl substances (PFAS), a class of "forever chemicals" which are used in manufacturing and are environmentally persistent. The term 'PFAS' includes a broad range of compounds with greatly diverse transport properties, including sorption behaviors. The ultimate goal is to use PAR² to model a variety compounds within a subclass of PFAS called PFAAs. 
 
 ![Sorption](animations/sorption.gif)
 
 # Next Steps
 
 - It would be useful to evaluate the impact of each modification on the runtime of PAR².
-- The implementation of retardation factors is preliminary, and will be modified in the future to more accurately reflect the behavior of various PFAA (a subclass of PFAS) compounds.
+- The implementation of retardation factors is preliminary, and will be modified in the future to more accurately reflect the behavior of various PFAA compounds.
