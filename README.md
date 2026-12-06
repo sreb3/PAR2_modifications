@@ -1,6 +1,24 @@
 # PAR² modifications
 This repository includes source code for a modified version of PAR² with additional capabilities, created as a CSCI 596: Scientific Computing & Visualization project. The original PAR² Lagrangian Random Walk Particle Tracking (RWPT) solute transport simulator is found [here](https://github.com/GerryR/par2). The yaml files for the simulations below are found in the Examples folder.
 
+# Build
+
+To build the modified executable, run the following commands inside the PAR2_modifications folder.
+
+```
+module load gcc/13.3.0
+module load cuda/12.6.3
+module load cmake/3.29.4
+module load yaml-cpp/0.8.0
+
+cmake -S . -B Build  -DCMAKE_BUILD_TYPE=Release
+cmake --build Build
+```
+
+The executable will be `PAR2_modifications/Build/par2`. Once you have MODFLOW output files, add their file paths to the input YAML file and run the executable like this:
+
+`./Build/par2 Examples/combined.yaml`
+
 # Original
 
 The original PAR² simulates the transport of particles beginning at a single box source defined by two vertices. 
