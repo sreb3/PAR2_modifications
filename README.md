@@ -3,7 +3,7 @@ This repository includes source code for a modified version of PAR² with additi
 
 # Original
 
-The original PAR² simulates the transport of particles beginning at a single box source. 
+The original PAR² simulates the transport of particles beginning at a single box source defined by two vertices. 
 
 ![Original](animations/original.gif)
 
@@ -25,7 +25,16 @@ When this mode is activated, an absorbing control plane is placed at a specified
 
 _Reason for implementation_: In highly heterogeneous media, the difference between the time it takes early vs. late arriving particles to reach the control plane is very large. This is because early arriving particles find highly conductive preferential flow paths, while late arrivals get trapped for long periods of time in low-conductivity zones. In scenarios where each particle's arrival time at a control plane is of interest, it is a waste of computational time to continue simulating early arrivals past the control plane while late arrivals make their way towards the control plane. First arrival mode alleviates this computational burden which, again, is particularly relevant in the context of Monte Carlo simulations.
 
-_Usage_:
+_Usage_: Add a `restart` block under `simulation`. `restart.start` is the absolute timestep represented by the saved snapshot, while `simulation.steps` is the absolute final timestep of the continued simulation, not the number of additional steps.
+
+```yaml
+simulation:
+    dt: 0.25
+    steps: 2000                 # Continue until absolute step 2000.
+    restart:
+        start: 1000             # The saved snapshot represents step 1000.
+        file: output/snap-1000.csv
+```
 
 # Multiple Source Locations
 
