@@ -85,7 +85,7 @@ simulation:
             - p1: [10, 25, 0]
               p2: [10, 75, 1]
 ```
-This example releases 10 particles per time step during steps 0-999, 3000-3999, and 6000-6999, and releases no particles between those intervals.
+This example above releases 10 particles per time step during steps 0-999, 3000-3999, and 6000-6999, and releases no particles between those intervals.
 
 # MODFLOW-6 Compatibility
 
