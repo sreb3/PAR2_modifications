@@ -1,0 +1,44 @@
+grid:
+  dimension: [200, 100, 1]
+  cell size: [1.0, 1.0, 1.0]
+
+physics:
+  porosity: 0.25
+  molecular diffusion: 1.0e-9
+  longitudinal dispersivity: 1.0e-6
+  transverse dispersivity: 1.0e-6
+  velocity:
+    type: modflow
+    file: ../../simulations/shared_logk_200x100/mc1/mf2005_output/mf2005_model.ftl
+
+simulation:
+  particles:
+    rate: [12, 12, 12, 12]
+    times:
+      - [[0, 999], [3000, 3999], [6000, 6999], [9000, 9999]]
+      - [[0, 999], [3000, 3999], [6000, 6999], [9000, 9999]]
+      - [[0, 999], [3000, 3999], [6000, 6999], [9000, 9999]]
+      - [[0, 999], [3000, 3999], [6000, 6999], [9000, 9999]]
+    start:
+      - {p1: [7.5, 10, 0], p2: [12.5, 15, 1]}
+      - {p1: [7.5, 35, 0], p2: [12.5, 40, 1]}
+      - {p1: [7.5, 60, 0], p2: [12.5, 65, 1]}
+      - {p1: [7.5, 85, 0], p2: [12.5, 90, 1]}
+    retardation:
+      - [{count: 4, factor: 1.0}, {count: 4, factor: 2.0}, {count: 4, factor: 3.0}]
+      - [{count: 4, factor: 1.0}, {count: 4, factor: 2.0}, {count: 4, factor: 3.0}]
+      - [{count: 4, factor: 1.0}, {count: 4, factor: 2.0}, {count: 4, factor: 3.0}]
+      - [{count: 4, factor: 1.0}, {count: 4, factor: 2.0}, {count: 4, factor: 3.0}]
+  dt: 0.25
+  steps: 10000
+  seed: 575
+  control plane:
+    first arrival: true
+    x: 190
+
+output:
+  snapshot:
+    file: four_intermittent_sorbing_snap_*.csv
+    skip: 100
+  arrivals:
+    file: four_intermittent_sorbing_arrivals.csv

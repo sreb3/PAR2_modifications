@@ -1,0 +1,44 @@
+grid:
+  dimension: [200, 100, 1]
+  cell size: [1.0, 1.0, 1.0]
+
+physics:
+  porosity: 0.25
+  molecular diffusion: 1.0e-9
+  longitudinal dispersivity: 1.0e-6
+  transverse dispersivity: 1.0e-6
+  velocity:
+    type: modflow
+    file: ../../simulations/shared_logk_200x100/mc1/mf2005_output/mf2005_model.ftl
+
+simulation:
+  particles:
+    rate: [500, 500, 500, 500, 500, 500, 500, 500]
+    times:
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+      - [[0, 0]]
+    start:
+      - {p1: [4, 19, 0], p2: [6, 21, 1]}
+      - {p1: [4, 39, 0], p2: [6, 41, 1]}
+      - {p1: [4, 59, 0], p2: [6, 61, 1]}
+      - {p1: [4, 79, 0], p2: [6, 81, 1]}
+      - {p1: [24, 19, 0], p2: [26, 21, 1]}
+      - {p1: [24, 39, 0], p2: [26, 41, 1]}
+      - {p1: [24, 59, 0], p2: [26, 61, 1]}
+      - {p1: [24, 79, 0], p2: [26, 81, 1]}
+  dt: 0.25
+  steps: 5000
+  seed: 575
+
+output:
+  snapshot:
+    file: eight_sources_snap_*.csv
+    skip: 60
+  arrivals:
+    file: eight_sources_arrivals.csv
