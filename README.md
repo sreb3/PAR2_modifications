@@ -128,7 +128,7 @@ simulation:
 
 # Combining features
 
-![Sorption](combined/sorption.gif)
+![Sorption](animations/combined.gif)
 
 # Next Steps
 
